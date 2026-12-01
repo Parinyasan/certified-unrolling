@@ -1,7 +1,9 @@
 # Certified adaptive-depth unrolling for sparse inverse problems
 
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.neucom.2026.135776-blue)](https://doi.org/10.1016/j.neucom.2026.135776)
+
 Code for the article *Certified adaptive-depth unrolling for sparse inverse problems* by Parinya Sanguansat and
-Supatta Viriyavisuthisakul (submitted to *Neurocomputing*).
+Supatta Viriyavisuthisakul, *Neurocomputing* 713 (2027) 135776, https://doi.org/10.1016/j.neucom.2026.135776.
 
 A learned unrolled network (the *head*, LISTA-type) is used only as a warm start for a certified fixed-point *tail*,
 the proximal-gradient iteration of an elastic-net problem. The tail is a contraction whose constant follows from two
@@ -131,7 +133,21 @@ Code: MIT (see `LICENSE`). The trained heads in the release asset: CC BY 4.0.
 
 ## Citation
 
-If you use this code, please cite the article (the journal reference will be added on publication):
+If you use this code, please cite the article:
 
 > P. Sanguansat and S. Viriyavisuthisakul, Certified adaptive-depth unrolling for sparse inverse problems,
-> submitted to Neurocomputing.
+> Neurocomputing 713 (2027) 135776. https://doi.org/10.1016/j.neucom.2026.135776
+
+```bibtex
+@article{SANGUANSAT2027135776,
+title = {Certified adaptive-depth unrolling for sparse inverse problems},
+journal = {Neurocomputing},
+volume = {713},
+pages = {135776},
+year = {2027},
+issn = {0925-2312},
+doi = {https://doi.org/10.1016/j.neucom.2026.135776},
+url = {https://www.sciencedirect.com/science/article/pii/S0925231226031747},
+author = {Parinya Sanguansat and Supatta Viriyavisuthisakul}
+}
+```
